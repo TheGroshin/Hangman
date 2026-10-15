@@ -32,3 +32,7 @@ while guesses != 6:
         guesses += 1
 else:
     print("You ran out of tries! Please play again!")
+
+# TODO: Change logic to accept words with multiple of the same letter
+# TODO: Allow user input instead of just using pre determined list
+# TODO: Wrap code in loop to allow for replayability
